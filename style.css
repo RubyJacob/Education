@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.home{
+    width: 100%;
+}
+.main{
+    margin: 1% 5%;
+    display: grid;
+    grid-template-columns: repeat(2,5fr);
+}
+.hea1{
+    padding-left: 60px;
+    padding-top: 80px;
+    font-family: "Lora", serif;
+}
+.mainimg{
+    padding-left: 80px;
+}
+.p1{
+    padding-top: 20px;
+     padding-left: 50px;
+}
+#line{
+    width: 80%; 
+     height: 4px; 
+    background-color: orange; 
+    margin: 10px 50px;
+}
+.poi{
+    font-size: 20px;
+    padding-left: 10px;
+}
+.courses{
+    height: 200px;
+    width: 80%;
+    margin: 2% 8%; 
+    background-color: white;   
+}
+.plan{
+     margin: 4% 8%; 
+}
+.serv{
+    font-family: "Lora", serif;
+}
+span{
+    color:brown;
+}
+.four{
+     margin: 4% 4%; 
+}
+.set{
+    height: 330px;
+    width: 330px;
+    border: solid 1px;
+}
+.acess{
+    margin: 4% 8%; 
+}
+.poin{
+    font-size: 20px;
+    padding-left: 20px;
+}
+.late{
+    margin: 1% 6%;
+}
+.study{
+    margin: 4% 2%;
+}
+.review{
+     margin: 4% 7%;
+}
+.new{
+     margin: 8% 8%;
+     height: 500px;
+}
+#foot{
+    width: 100%;
+    margin-top: 30px;
+}
+.foot-con{
+    display: grid;
+    grid-template-columns: repeat(4,5fr);
+    padding: 10px;
+    margin-left: 20px;
+}
+.ft>a{
+    display: block;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+}
+.ft{
+    color: white;
+}
+#abo{
+    padding-bottom: 20px;
+    text-align: center;
+    color:brown;
+    font-size: 30px;
+}
+ #explore{
+    height: 100px;
+    margin-left: 20px;
+} 

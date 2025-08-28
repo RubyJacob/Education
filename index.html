@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Lobster&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<body class="bg-gradient-to-r from-yellow-50 to-white-50">
+        <!-- home -->
+        <div class="home">
+          <!-- nav -->
+          <nav class="relative bg-transparent">
+  <div class=" px-2 sm:px-6 lg:px-8">
+    <div class="relative flex h-30 items-center justify-between">
+      <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+        <!-- Mobile menu button-->
+        <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+          <span class="absolute -inset-0.5"></span>
+          <span class="sr-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+            <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+        <div class="flex shrink-0 items-center">
+          <img src="./eduimages/e94b077d2800ca758e9eb9e7e8178ff3-removebg-preview.png" alt="Your Company" class="h-25 w-40" />
+        </div>
+        <div class="hidden sm:flex flex-1 justify-center">
+          <div class="flex space-x-4 items-center">
+            <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+            <a href="#" aria-current="page" class="rounded-md  px-3 py-2 text-2xl font-medium text-black-300">Home</a>
+<el-dropdown class="inline-block">
+  <button class="inline-flex w-full justify-center rounded-md px-3 py-2 text-2xl font-medium text-black-300 hover:bg-white/5 hover:text-red-950">
+    Courses
+    <svg viewBox="0 0 20 20" fill="currentColor" data-slot="icon" aria-hidden="true" class="-mr-1 size-5 text-gray-400">
+      <path d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
+    </svg>
+  </button>
+
+  <el-menu anchor="bottom end" popover class="w-56 origin-top-right rounded-md bg-white shadow-lg outline-1 outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+    <div class="py-1">
+      <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">Mern</a>
+      <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">Data Science</a>
+      <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">UI/UX</a>
+      <form action="#" method="POST">
+        <button type="submit" class="block w-full px-4 py-2 text-left text-sm text-gray-700 focus:bg-gray-100 focus:text-gray-900 focus:outline-hidden">Robotics</button>
+      </form>
+    </div>
+  </el-menu>
+</el-dropdown>
+
+            <a href="#" class="rounded-md px-3 py-2 text-2xl font-medium text-black-300 hover:bg-white/5 hover:text-red-950">Blog</a>
+            <a href="#" class="rounded-md px-3 py-2 text-2xl font-medium text-black-300 hover:bg-white/5 hover:text-red-950">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+        <button type="button" class="relative rounded-full p-1 text-gray-400 focus:outline-2 focus:outline-offset-2 focus:outline-indigo-500">
+          <span class="absolute -inset-1.5"></span>
+          <span class="sr-only">View notifications</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <!-- Profile dropdown -->
+        <el-dropdown class="relative ml-3">
+          <button class="relative flex rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">
+            <span class="absolute -inset-1.5"></span>
+            <span class="sr-only">Open user menu</span>
+            <img src="./eduimages/OIP.webp" alt="" class="size-8 rounded-full bg-gray-800 outline -outline-offset-1 outline-white/10" />
+          </button>
+
+          <el-menu anchor="bottom end" popover class="w-48 origin-top-right rounded-md bg-white py-1 shadow-lg outline outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Your profile</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Settings</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Sign out</a>
+          </el-menu>
+        </el-dropdown>
+      </div>
+    </div>
+  </div>
+
+  <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+    <div class="space-y-1 px-2 pt-2 pb-3">
+      <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+      <a href="#" aria-current="page" class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white">Home</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Courses</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Blog</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+    </div>
+  </el-disclosure>
+           </nav>
+           <div class="main flex flex-col md:flex-row items-center px-6 md:px-12">
+            <div class="maincontent text-center md:text-left flex-1">
+              <h1 class="text-8xl font-semibold hea1">A New Way of <br> Digital Literacy </h1>
+              <div id="line"></div>
+              <p class="p1 text-2xl">A Solution for easy and flexible online learning, you can study <br> anywhere  through this platform.</p>
+              <div class="play flex p-11 place-items-center">
+                <button class="get rounded-full bg-cyan-500 px-7 py-4 text-white">Get Started</button>
+                <i class="fa-solid fa-circle-play fa-3x pl-4 text-orange-300"></i> 
+              </div>
+              <div class="points px-3 ">
+                <a href="" class="poi"><i class="fa-solid fa-circle-check text-cyan-500"></i>Experienced mentors</a>
+                 <a href="" class="poi"><i class="fa-solid fa-circle-check text-cyan-500"></i>Quality Videos</a>
+                  <a href="" class="poi"><i class="fa-solid fa-circle-check text-cyan-500"></i>Affordable prices</a>
+              </div>
+            </div>
+            <div class="mainimg flex-1 mt-6 md:mt-0">
+              <img src="./eduimages/Girl-sitting-laptop.efb6c405791d69a79961.png" alt="">
+            </div>
+           </div>
+
+
+
+        </div>
+        <!-- courses -->
+         <div class="courses bg-white-950 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 p-6" >
+          <div class="ud"><img  src="./eduimages/five.jpg" alt="" style="height: 150px;"></div>
+           <div class="ud"><img  src="./eduimages/udemy-featured.jpg" alt="" style="height: 150px;"></div>
+           <div class="ud"><img  src="./eduimages/corsera.jpg" alt="" style="height: 150px;"></div>
+           <div class="ud"><img  src="./eduimages/OIP (1).webp" alt="" style="height: 150px;"></div>
+         </div>
+         <!-- plan -->
+          <div class="plan flex justify-center px-4 text-center">
+  <h1 class="serv font-semibold text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+    We Provide The Best <span class="text-cyan-500">Services</span>
+  </h1>
+         </div>
+          <div class="four grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-6">
+            <div class="set rounded-4xl flex flex-col items-center pt-10 hover:bg-sky-100 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110">
+               <div class="w-28 h-28 rounded-full bg-blue-300 flex items-center justify-center">
+                 <i class="fa-solid fa-book fa-3x"></i>
+               </div>
+                <p class="mt-4 text-lg font-semibold">Set Your Plan</p>
+                 <p class="text-gray-600 text-lg px-2 pt-2 text-center">Start your journey with a well-defined roadmap.
+               Plan your learning schedule.
+              Stay on track and achieve your goals.</p>
+            </div>
+           <div class="set rounded-4xl flex flex-col items-center pt-10 hover:bg-yellow-100 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110">
+               <div class="w-28 h-28 rounded-full bg-yellow-200 flex items-center justify-center">
+                 <i class="fa-solid fa-magnifying-glass fa-3x"></i>
+               </div>
+                <p class="mt-4 text-lg font-semibold">Find Your Course</p>
+                 <p class="text-gray-600 text-lg px-2 pt-2 text-center">Explore from a wide range of curated programs.
+              Pick the one that matches your passion.
+             Learn what truly you.</p>
+            </div>
+            <div class="set rounded-4xl flex flex-col items-center pt-10 hover:bg-indigo-100 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110">
+               <div class="w-28 h-28 rounded-full bg-indigo-200 flex items-center justify-center">
+                <i class="fa-solid fa-table fa-3x"></i>
+               </div>
+                <p class="mt-4 text-lg font-semibold">Book Your Seat</p>
+                 <p class="text-gray-600 text-lg px-2 pt-2 text-center">Reserve your spot quickly.
+               No waiting, no hassle — just one click.
+               Be part of the classroom without delays.</p>
+            </div>
+            <div class="set rounded-4xl flex flex-col items-center pt-10 hover:bg-pink-100 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110">
+               <div class="w-28 h-28 rounded-full bg-pink-200 flex items-center justify-center">
+                <i class="fa-solid fa-certificate fa-3x"></i>
+               </div>
+                <p class="mt-4 text-lg font-semibold">Get Certificate</p>
+                 <p class="text-gray-600 text-lg px-2 pt-2 text-center">Complete your course with confidence.
+            Earn a recognized certificate and showcase your achievement.</p>
+            </div>
+          </div>
+          <!-- acess -->
+           <div class="acess grid grid-cols-1 md:grid-cols-2 gap-10 items-center p-6">
+             <div class="acimg">
+                  <img src="./eduimages/hero-image.webp" alt="">
+             </div>
+             <div class="accon">
+                <h1 class="pt-10 text-6xl font-semibold">Access to everything <br> for everyone</h1>
+                <p class="pt-10 text-xl">Easy secure access to digital learning resouces should be the status in the education.</p>
+                 <div class="points pt-10 ">
+                <a href="" class="poin"><i class="fa-solid fa-circle-check text-cyan-500"></i>World Class</a>
+                 <a href="" class="poin"><i class="fa-solid fa-circle-check text-cyan-500"></i>Flexible</a>
+              </div>
+              <div class="points pt-8 ">
+                <a href="" class="poin"><i class="fa-solid fa-circle-check text-cyan-500"></i>Affordable</a>
+                 <a href="" class="poin"><i class="fa-solid fa-circle-check text-cyan-500"></i>Job-Relevant</a>
+              </div>
+              <div class="play flex p-8 place-items-center">
+                <button class="get rounded-full bg-cyan-600 px-8 py-4 text-white hover:bg-red-700">Explore with Us</button>
+              </div>
+             </div>
+           </div>
+           <!-- latest -->
+            <div class="late">
+              <h1 class="text-6xl font-semibold pb-5">Our Latest Courses</h1>
+              <div class="cor flex justify-between">
+                <p class="text-xl">Choose from 500+ online video courses with new <br> additions published evey month</p>
+                <button class=" rounded-full bg-cyan-600 px-8 py-3 text-white hover:bg-red-700">View More</button>
+              </div>
+            </div>
+            <!-- study -->
+             <div class="study grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-6">
+              <div class="st border-2 bg-gray-100  w-sm h-125 rounded-3xl text-center transform transition duration-700 ease-in-out hover:scale-110  ">
+                <img src="./eduimages/full.jpg" class="rounded-t-3xl h-80" alt="">
+                <h2 class="text-xl font-semibold p-2">MERN Full-Stack Development Program</h2>
+                <p class="text-lg">Learn MongoDB, Express, React & Node.js</p>
+                <p class="text-xl">12hr 20min . 15 lessons</p>
+                <i class="fa-solid fa-circle-play fa-3x pt-2 text-slate-950"></i>
+              </div>
+              <div class="st border-2 bg-gray-100 w-sm h-125 rounded-3xl text-center transform transition duration-700 ease-in-out hover:scale-110">
+                <img src="./eduimages/datascienec.png" class="rounded-t-3xl h-80"  alt="">
+                <h2 class="text-xl font-semibold p-2">Applied Data Science with Python & ML</h2>
+                <p class="text-lg">Fast-Track Your Analytics Career</p>
+                <p class="text-xl">15hr 30min . 18 lessons</p>
+                <i class="fa-solid fa-circle-play fa-3x pt-2 text-slate-950"></i>
+
+              </div>
+              <div class="st border-2 bg-gray-100 w-sm h-125 rounded-3xl text-center transform transition duration-700 ease-in-out hover:scale-110">
+                <img src="./eduimages/UIUX-img.jpg" class="rounded-t-3xl h-80" alt="">
+                <h2 class="text-xl font-semibold p-2">Advanced UI/UX Design Training</h2>
+                <p class="text-lg">Master UI Flows & UX Journeys</p>
+                <p class="text-xl">9hr 15min . 15 lessons</p>
+                <i class="fa-solid fa-circle-play fa-3x pt-2 text-slate-950"></i>
+
+              </div>
+              <div class="st border-2 bg-gray-100 w-sm h-125 rounded-3xl text-center transform transition duration-700 ease-in-out hover:scale-110">
+                <img src="./eduimages/robo.png"class="rounded-t-3xl h-80"  alt="">
+                <h2 class="text-xl font-semibold p-2">Professional Robotics Developer Course</h2>
+                <p class="text-lg">Build the Future of Machines</p>
+                <p class="text-xl">18hr 40min . 23 lessons</p>
+                <i class="fa-solid fa-circle-play fa-3x pt-2  text-slate-950"></i>
+              </div>
+             </div>
+             <!-- reviews -->
+              <div class="review">
+                <div class="what flex justify-between">
+                  <h1 class="text-6xl font-semibold pb-5 pb-10">See All Reviews</h1>
+                  <div class="caret">
+                  <i class="fa-solid fa-caret-left fa-3x"></i>
+                  <i class="fa-solid fa-caret-right fa-3x"></i>
+                  </div>
+                </div>
+                <!-- Testimonial Card -->
+                 <div class="test grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+               <div class="max-w-120 mx-auto bg-white rounded-2xl shadow-lg p-2 ">
+  <!-- Header: Name + Quote icon -->
+  <div class="flex items-center justify-between mb-4">
+    <div>
+      <h3 class="text-lg font-semibold text-gray-900">Aarav Nair</h3>
+      <p class="text-sm text-gray-500">Software Engineer</p>
+    </div>
+    <!-- Quote Icon -->
+    <svg class="w-8 h-8 text-orange-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7.17 6A4.17 4.17 0 0 0 3 10.17V21h7v-9H6.83A3.17 3.17 0 0 1 10 8.83V6H7.17zm10 0A4.17 4.17 0 0 0 13 10.17V21h7v-9h-3.17A3.17 3.17 0 0 1 21 8.83V6h-3.83z"/>
+    </svg>
+  </div>
+
+  <!-- Stars -->
+  <div class="flex items-center gap-1 mb-3" aria-label="Rated 5 out of 5">
+    <!-- 5 filled stars -->
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/>
+    </svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+  </div>
+
+  <!-- Review -->
+  <p class="text-gray-700 leading-relaxed">
+    The platform offers an excellent blend of theory and hands-on projects. Lessons are
+    clear, engaging, and easy to follow. The flexibility to learn at my own pace made all
+    the difference—highly recommended!
+  </p>
+                </div>
+                
+                <div class="max-w-120 mx-auto bg-white rounded-2xl shadow-lg p-2 ">
+  <!-- Header: Name + Quote icon -->
+  <div class="flex items-center justify-between mb-4">
+    <div>
+      <h3 class="text-lg font-semibold text-gray-900">Alex Sam</h3>
+      <p class="text-sm text-gray-500">AI Engineer</p>
+    </div>
+    <!-- Quote Icon -->
+    <svg class="w-8 h-8 text-orange-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7.17 6A4.17 4.17 0 0 0 3 10.17V21h7v-9H6.83A3.17 3.17 0 0 1 10 8.83V6H7.17zm10 0A4.17 4.17 0 0 0 13 10.17V21h7v-9h-3.17A3.17 3.17 0 0 1 21 8.83V6h-3.83z"/>
+    </svg>
+  </div>
+
+  <!-- Stars -->
+  <div class="flex items-center gap-1 mb-3" aria-label="Rated 5 out of 5">
+    <!-- 5 filled stars -->
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/>
+    </svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+  </div>
+
+  <!-- Review -->
+  <p class="text-gray-700 leading-relaxed">
+    A great place to upskill! The content is well-structured and industry-relevant. Mentors explain complex topics in a simple way, and the real-world assignments gave me the confidence to apply what I learned
+  </p>
+                </div>
+ 
+                <div class="max-w-120 mx-auto bg-white rounded-2xl shadow-lg p-2 ">
+  <!-- Header: Name + Quote icon -->
+  <div class="flex items-center justify-between mb-4">
+    <div>
+      <h3 class="text-lg font-semibold text-gray-900">Swetha Mohan</h3>
+      <p class="text-sm text-gray-500">Jnr SDE</p>
+    </div>
+    <!-- Quote Icon -->
+    <svg class="w-8 h-8 text-orange-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7.17 6A4.17 4.17 0 0 0 3 10.17V21h7v-9H6.83A3.17 3.17 0 0 1 10 8.83V6H7.17zm10 0A4.17 4.17 0 0 0 13 10.17V21h7v-9h-3.17A3.17 3.17 0 0 1 21 8.83V6h-3.83z"/>
+    </svg>
+  </div>
+
+  <!-- Stars -->
+  <div class="flex items-center gap-1 mb-3" aria-label="Rated 5 out of 5">
+    <!-- 5 filled stars -->
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/>
+    </svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+    <svg class="w-5 h-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.036a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.036a1 1 0 0 0-1.176 0l-2.802 2.036c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 0 0 .95-.69l1.07-3.292z"/></svg>
+  </div>
+
+  <!-- Review -->
+  <p class="text-gray-700 leading-relaxed">
+   The platform truly stands out for its quality and support. The courses cover everything from basics to advanced topics, and the doubt-solving sessions are a huge plus. I feel more career-ready after completing my program here.
+  </p>
+                </div>
+
+                </div>
+
+              </div>
+              <!-- newsletter -->
+              <div class="new bg-[url('./eduimages/new.jpg')] bg-cover">
+               <h1 class="text-rose-950 text-7xl p-10">Subscribe Us To Newsletter </h1>
+               <p class="text-xl  pl-10">Stay updated with our educational news.We’re excited to share the latest updates from our digital learning community!</p>
+               <div class="b p-10 ">
+               <button class=" rounded-full bg-orange-800 px-60 py-3 text-white ">Send Your Email</button>
+               </div>
+              </div>
+              <!-- footer -->
+               <footer id="foot">
+        <div class="foot-con">
+             <div class="ft ">
+            <a href=""><i class="fa-brands fa-facebook text-cyan-500"></i> Facebook</a><br>
+            <a href=""><i class="fa-brands fa-instagram text-fuchsia-700"></i> Instagram</a><br>
+            <a href=""><i class="fa-brands fa-youtube text-red-700"></i>  Youtube</a><br>
+            <a href=""><i class="fa-brands fa-threads"></i> Threads</a><br>
+            <a href=""><i class="fa-brands fa-linkedin text-cyan-500"></i> LinkedIn</a><br>
+             </div>
+            <div class="ft">
+            <h2 id="abo">Programs</h2> 
+            <a href="">Learning Modules</a><br>
+            <a href="">Partnership</a><br>
+            <a href="">Event</a><br>
+            <a href="">Watch Demo</a><br>
+            </div>
+        <div class="ft">
+             <h2 id="abo">About</h2> 
+             <a href="">Our Company</a><br>
+            <a href="">Career</a><br>
+            <a href="">Investor Relations</a><br>
+            <a href="">Social Impact</a><br>
+        </div>
+        <div class="ft">
+             <h2 id="abo">Resources</h2> 
+            <a href="">Contact</a><br>
+            <a href="">Give Feedback</a><br>
+            <a href="">System Status</a><br>
+            <a href="">Privacy Policy</a><br>
+        </div>
+       </div>
+    </footer>
+</body>
+</html>
